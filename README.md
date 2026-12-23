@@ -1,28 +1,26 @@
 # Hi, I'm Davide Passariello 👋
 
-### Digital Humanities MSc Student | Python · AI · Cybersecurity · Digital Technologies
+### Digital Humanities Graduate | Python · AI · Cybersecurity · Digital Technologies
 
-I'm a Master's student in Digital Humanities at the University of Naples L'Orientale and Parthenope, Italy.
+I hold a Master's degree in Digital Humanities from the University of Naples L'Orientale and Parthenope, Italy. My background combines humanistic research with applied technology, including software development, data analysis, cybersecurity and interactive digital experiences.
 
-My academic background combines humanities research, programming, artificial intelligence, cybersecurity and interactive digital technologies.
+I enjoy building practical prototypes that connect technical skills with cultural heritage, education, research and human-computer interaction.
 
-I enjoy developing practical projects that connect technical skills with cultural heritage, data analysis and human-computer interaction.
-
-🌐 **[Explore my personal portfolio](https://davidepassariello.github.io/)**
-
+🌐 **[Explore my personal portfolio](https://davidepassariello.github.io/)**  
 💼 **[Connect with me on LinkedIn](https://www.linkedin.com/in/davidepassariello/)**
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📊 [Coastal Palaeocliff Mapping with Machine Learning](https://github.com/davidepassariello/cilento-paleocliffs-ml)
+### 🔐 [GLAM Phishing Awareness Simulator — Cybersecurity Awareness for GLAM](https://github.com/davidepassariello/GLAM-Phishing-Awareness-Simulator)
 
-**Python · Scikit-learn · Random Forest · SVM · QGIS**
+**React · TypeScript · Vite · Supabase · PostgreSQL · Deno · Hono · Anthropic API**
 
-Developed a Python machine learning pipeline for the classification and mapping of palaeocliffs along the Cilento coast.
+A research prototype developed for my Master's thesis on cybersecurity awareness in Galleries, Libraries, Archives and Museums (GLAM). It simulates a webmail client, records participants' decisions when handling legitimate and suspicious messages, and provides feedback through a Scenario-Based Learning experience with selected gamification elements. Optional AI-generated conversations with simulated characters are supported through the Anthropic API.
 
-Includes data preprocessing, exploratory analysis, predictive modelling, performance evaluation and geospatial prediction export.
+- 🌐 **[Open the interactive demo](https://slip-spoof-23292241.figma.site/)** — password-protected; access available on request.
+- 🧩 The frontend can be run locally. Backend services require an active, separately configured Supabase project; AI-generated dialogue additionally requires a valid Anthropic API key and available API credit. The hosted demo depends on these external services and may be temporarily unavailable if a free-tier project is paused. See the repository README and architecture documentation for setup instructions and limitations.
 
 ### 🌐 [DHorizons — Digital Humanities Student Portal](https://github.com/davidepassariello/dhorizons-flask-webapp)
 
@@ -30,15 +28,19 @@ Includes data preprocessing, exploratory analysis, predictive modelling, perform
 
 Developed an academic web application featuring dynamic content, administrative authentication, database integration, and management of news, events and educational resources.
 
+### 📊 [Geospatial Machine Learning](https://github.com/davidepassariello/cilento-paleocliffs-ml)
+
+**Python · Scikit-learn · Random Forest · SVM · QGIS**
+
+Developed a Python machine learning pipeline for the classification and mapping of coastal palaeocliffs in Cilento, combining data preparation, predictive modelling, model evaluation and GIS-based processing and visualization in QGIS.
+
 ### 🔐 [Two-Factor Authentication — Python & MySQL](https://github.com/davidepassariello/python-mysql-2fa-demo)
 
 **Python · MySQL · PyOTP · Cybersecurity**
 
 An educational authentication project demonstrating password verification and time-based one-time passwords (TOTP).
 
-The portfolio edition includes security improvements and documentation of the authentication workflow.
-
-### 💬 [I silenzi di ELIZA — Interactive Digital Storytelling](https://github.com/davidepassariello/eliza-digital-storytelling)
+### 💬 [The Silences of ELIZA — Interactive Digital Storytelling](https://github.com/davidepassariello/eliza-digital-storytelling)
 
 **HTML · CSS · JavaScript · Digital Storytelling**
 
@@ -52,27 +54,18 @@ A collaborative, scroll-based storytelling experience exploring the history of E
 
 An exploratory 3D experience featuring gaze-based interactions, dynamic lighting, particle systems and spatial audio.
 
-🎬 **[Watch the gameplay demonstration](https://youtu.be/ecH1rXpAl-c)**
-
-🎮 **[View the project on itch.io](https://davide-deathgun.itch.io/lantro-dellalchimista)**
+🎬 **[Watch the gameplay demonstration](https://youtu.be/ecH1rXpAl-c)** · 🎮 **[View the project on itch.io](https://davide-deathgun.itch.io/lantro-dellalchimista)**
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Toolkit
 
-- **Programming:** Python, SQL, JavaScript, C#
-- **Web Development:** Flask, HTML, CSS, SQLAlchemy
-- **AI & Data Analysis:** Machine Learning, Scikit-learn, Generative AI, LLMs
-- **Cybersecurity:** Authentication, TOTP, Security Awareness
-- **Interactive Technologies:** Unity, QGIS, Digital Storytelling
-
-## 🎓 Currently Working On
-
-**Master's Thesis — Cybersecurity Awareness Simulation**
-
-Developing an experimental simulation-based learning prototype focused on cybersecurity awareness, with an emphasis on realistic scenarios, interactive decision-making and performance evaluation.
-
-*Project in development.*
+- **Programming:** Python, TypeScript, JavaScript, SQL, C#
+- **Web & Frontend:** React, Vite, Flask, HTML, CSS
+- **Backend & Databases:** Supabase Edge Functions, Deno, Hono, PostgreSQL, SQLite, MySQL
+- **AI & Data:** Anthropic API, LLM integration, Machine Learning, scikit-learn, pandas, QGIS
+- **Cybersecurity:** Authentication, TOTP, phishing awareness, Scenario-Based Learning
+- **Interactive Technologies:** Unity, digital storytelling
 
 ## 🌍 Languages
 
@@ -80,8 +73,7 @@ Italian (Native) · English (C1 Cambridge Advanced) · Portuguese (B2)
 
 ---
 
-📍 Naples, Italy
-
+📍 Naples, Italy  
 **[Portfolio](https://davidepassariello.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/davidepassariello/)**
 
-*Selected academic projects documenting my learning journey across technology and the humanities.*
+*Selected academic and research projects connecting technology and the humanities.*
