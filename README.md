@@ -19,7 +19,6 @@ I enjoy building practical prototypes that connect technical skills with cultura
 
 A research prototype developed for my Master's thesis on cybersecurity awareness in Galleries, Libraries, Archives and Museums (GLAM). It simulates a webmail client, records participants' decisions when handling legitimate and suspicious messages, and provides feedback through a Scenario-Based Learning experience with selected gamification elements. Optional AI-generated conversations with simulated characters are supported through the Anthropic API.
 
-- ✉️ **[Request demo access](mailto:davide.passariello@outlook.com?subject=GLAM%20Phishing%20Awareness%20Simulator%20-%20Demo%20access)** — the hosted prototype is password-protected; access is shared on request.
 - 🧩 The frontend can be run locally. Backend services require an active, separately configured Supabase project; AI-generated dialogue additionally requires a valid Anthropic API key and available API credit. The hosted demo depends on these external services and may be temporarily unavailable if a free-tier project is paused. See the repository README and architecture documentation for setup instructions and limitations.
 
 ### 🌐 [DHorizons - Digital Humanities Student Portal](https://github.com/davidepassariello/dhorizons-flask-webapp)
