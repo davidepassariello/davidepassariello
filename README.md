@@ -13,7 +13,7 @@ I enjoy building practical prototypes that connect technical skills with cultura
 
 ## 🚀 Featured Projects
 
-### 🔐 [GLAM Phishing Awareness Simulator — Cybersecurity Awareness for GLAM](https://github.com/davidepassariello/GLAM-Phishing-Awareness-Simulator)
+### 🔐 [GLAM Phishing Awareness Simulator - Cybersecurity Awareness for GLAM](https://github.com/davidepassariello/GLAM-Phishing-Awareness-Simulator)
 
 **React · TypeScript · Vite · Supabase · PostgreSQL · Deno · Hono · Anthropic API**
 
@@ -22,7 +22,7 @@ A research prototype developed for my Master's thesis on cybersecurity awareness
 - ✉️ **[Request demo access](mailto:davide.passariello@outlook.com?subject=GLAM%20Phishing%20Awareness%20Simulator%20-%20Demo%20access)** — the hosted prototype is password-protected; access is shared on request.
 - 🧩 The frontend can be run locally. Backend services require an active, separately configured Supabase project; AI-generated dialogue additionally requires a valid Anthropic API key and available API credit. The hosted demo depends on these external services and may be temporarily unavailable if a free-tier project is paused. See the repository README and architecture documentation for setup instructions and limitations.
 
-### 🌐 [DHorizons — Digital Humanities Student Portal](https://github.com/davidepassariello/dhorizons-flask-webapp)
+### 🌐 [DHorizons - Digital Humanities Student Portal](https://github.com/davidepassariello/dhorizons-flask-webapp)
 
 **Python · Flask · SQLite · SQLAlchemy · HTML · CSS · JavaScript**
 
@@ -34,13 +34,13 @@ Developed an academic web application featuring dynamic content, administrative 
 
 Developed a Python machine learning pipeline for the classification and mapping of coastal palaeocliffs in Cilento, combining data preparation, predictive modelling, model evaluation and GIS-based processing and visualization in QGIS.
 
-### 🔐 [Two-Factor Authentication — Python & MySQL](https://github.com/davidepassariello/python-mysql-2fa-demo)
+### 🔐 [Two-Factor Authentication - Python & MySQL](https://github.com/davidepassariello/python-mysql-2fa-demo)
 
 **Python · MySQL · PyOTP · Cybersecurity**
 
 An educational authentication project demonstrating password verification and time-based one-time passwords (TOTP).
 
-### 💬 [The Silences of ELIZA — Interactive Digital Storytelling](https://github.com/davidepassariello/eliza-digital-storytelling)
+### 💬 [The Silences of ELIZA - Interactive Digital Storytelling](https://github.com/davidepassariello/eliza-digital-storytelling)
 
 **HTML · CSS · JavaScript · Digital Storytelling**
 
@@ -48,7 +48,7 @@ A collaborative, scroll-based storytelling experience exploring the history of E
 
 🌐 **[Explore the live website](https://davidepassariello.github.io/eliza-digital-storytelling/)**
 
-### 🎮 [The Alchemist's Lair — Unity Gaze Interaction](https://github.com/davidepassariello/alchemists-lair-unity)
+### 🎮 [The Alchemist's Lair - Unity Gaze Interaction](https://github.com/davidepassariello/alchemists-lair-unity)
 
 **Unity · C# · Raycasting · Interactive 3D**
 
